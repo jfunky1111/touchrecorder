@@ -1,9 +1,8 @@
-| Part | Description | Qty | Unit | Total | Vendor | Link |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| ideaspark ESP32 Development Board 1.14" LCD | ESP32 board with integrated TFT display | 1 | $12.99 | $12.99 | Amazon | https://www.amazon.com/gp/product/B0D7S7YQMC |
-| INMP441 I2S MEMS Microphone Module (3-Pack) | Voice recording microphone | 1 | $9.99 | $9.99 | Amazon | https://www.amazon.com/gp/product/B0H1D77BN8 |
-| Micro SD TF Card SPI Module (6-Pack) | SD card storage interface | 1 | $6.99 | $6.99 | Amazon | https://www.amazon.com/gp/product/B0BV8ZQ81F |
-| OCR 180pcs 6x6mm Tactile Push Button Kit | Go/Stop control buttons | 1 | $8.59 | $8.59 | Amazon | https://www.amazon.com/gp/product/B01MRP025V |
-| JLCPCB PCB Order | Main PCB fabrication | 1 | $3.20 | $3.20 | JLCPCB | https://jlcpcb.com |
-| **Tax & Shipping** | Amazon order shipping/tax | - | - | **$6.12** | - | - |
-| **Grand Total** |  |  |  | **$47.88** |  |  |
+Part,Description,Qty,Unit Price,Line Total,Vendor,Link
+"ideaspark ESP32 Development Board 1.14 LCD","ESP32 board with integrated TFT display",1,12.99,12.99,"Amazon","https://www.amazon.com/gp/product/B0D7S7YQMC"
+"INMP441 I2S MEMS Microphone Module (3-Pack)","Voice recording microphone",1,9.99,9.99,"Amazon","https://www.amazon.com/gp/product/B0H1D77BN8"
+"Micro SD TF Card SPI Module (6-Pack)","SD card storage interface",1,6.99,6.99,"Amazon","https://www.amazon.com/gp/product/B0BV8ZQ81F"
+"OCR 180pcs 6x6mm Tactile Push Button Kit","Go/Stop control buttons",1,8.59,8.59,"Amazon","https://www.amazon.com/gp/product/B01MRP025V"
+"JLCPCB PCB Order","Main PCB fabrication",1,3.20,3.20,"JLCPCB","https://jlcpcb.com"
+"Tax & Shipping","Amazon order shipping/tax","-","-",6.12,"-","-"
+"Grand Total","","","",47.88,"",""
