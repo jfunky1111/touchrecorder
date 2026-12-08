@@ -22,6 +22,19 @@ Making a durable, easy-to-use voice recorder for my mom's classroom with a cool 
 3. Solder switches via wires
 4. Do code stuff in Arduino IDE
 
+
+## BOM
+
+| Part | Description | Qty | Unit | Total | Vendor | Link |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| Ideaspark ESP32 board with screen | Code running, breakout pins, and the small screen | 1 | $12.99 | $12.99 | Amazon/Ideaspark | [View Product](https://amazon.com) |
+| Mic | Voice recording | 1 | $9.99 | $9.99 | Amazon | [Search Amazon](https://amazon.com) |
+| SD card slot | File storage | 1 | $6.99 | $6.99 | Amazon | [Search Amazon](https://amazon.com) |
+| Push buttons | Go/stop control | 1 | $8.59 | $8.59 | Amazon | [Search Amazon](https://amazon.com) |
+| JLCPCB pcb order | Main PCB to put all components on it | 1 | $3.20 | $3.20 | JLCPCB | [JLCPCB](https://jlcpcb.com) |
+| **Tax & shipping** | For the whole order | - | - | **$6.12** | - | - |
+
+
 # Schematic + PCB layout
 PCB 
 
