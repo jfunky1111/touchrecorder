@@ -25,7 +25,12 @@ Making a durable, easy-to-use voice recorder for my mom's classroom with a cool 
 ## 3d files
 
 In Github, also
+
+
 [board in case.step](https://cad.onshape.com/documents/a0d6862a44d8f1490d625181/w/d1c0a7312c428d017c629880/e/ddf40f8f2b0f957ec6e61953?renderMode=0&uiState=6b1c32278e857a7bb56cc98d)
+
+
+
 [just case.step](https://cad.onshape.com/documents/1bec34c8911a5d5319a08632/w/62c4ae4e7b2c154147be3794/e/bc7fc1341d15b95ae2ca9c76?renderMode=0&uiState=6b1c33015f58123ffd82e143)
 
 
